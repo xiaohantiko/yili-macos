@@ -67,19 +67,11 @@ npm --prefix Windows start
 
 ## 更新日志
 
-### 0.3.0
+### 2026-11-18
 
-- macOS、Windows x64 和 Windows ARM64 新增按需生成的 GPT 运势解读，支持今天及所选日期。
-- 两端共用提示词、模型和输出格式。解读同时展示本地推算依据及适用边界。
-- 新增会话密钥设置、取消生成和接口错误提示。
+- [0.3.0](https://github.com/xiaohantiko/yili-macos/releases/tag/v0.3.0) · Mac 和 Windows（x64、ARM64）可按需生成当天或指定日期的 GPT 运势解读。两端共用模型、提示词和输出格式，并展示本地推算依据与适用边界。可设置会话密钥、取消生成或查看接口错误。
 
-### 0.2.0
+### 2026-11-16
 
-- 新增 Windows x64 和 ARM64 便携版，支持出生资料录入、四柱命盘、五行解读和每日运势。
-- Windows 与 macOS 共用同一份二十四节气数据，采用一致的排盘和解读规则。
-- 修复 macOS 排盘对部分历史时区中含秒时差的处理。
-
-### 0.1.0
-
-- 发布首个 macOS 版本，提供生辰命盘、五行分布、日主解读和每日运势。
-- 支持出生时区搜索、前后日运势切换和本机保存出生资料。
+- [0.2.0](https://github.com/xiaohantiko/yili-macos/releases/tag/v0.2.0) · 新增 Windows x64、ARM64 便携版，可录入出生资料、查看四柱、五行及每日运势。两端共用二十四节气数据和排盘规则，macOS 修正了部分历史时区中精确到秒的时差处理。
+- [0.1.0](https://github.com/xiaohantiko/yili-macos/releases/tag/v0.1.0) · 首个 macOS 版本支持生辰排盘、五行分布、命理解读和每日运势，可搜索出生时区、前后切换日期并在本机保存资料。
